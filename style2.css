@@ -1,0 +1,12 @@
+.menu > li {
+  color: blue ;
+  border: 2px solid black; 
+  padding: 5px;
+  margin: 5px;
+}
+.menu li li {
+  color: black;
+}
+.info > p {
+background-color: yellow;
+}
